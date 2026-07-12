@@ -1,0 +1,2 @@
+export const BASE_WORDS_PER_MINUTE = 145;
+export const DEFAULT_HYPNOSIS_RATE = 0.82;
